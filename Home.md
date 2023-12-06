@@ -1,5 +1,5 @@
 ## 개요
-- [Geera 화면구성도](https://ovenapp.io/view/MMxoO3tWvD80NyTJEI1u8dlm6krFMXP7/)
+- [Geera 프로토타입](https://ovenapp.io/view/MMxoO3tWvD80NyTJEI1u8dlm6krFMXP7/)
 - [Geera Database Scheme](https://github.com/f-lab-edu/geera/assets/62599371/f98b6885-cd59-408f-9d89-bf76505cdbe9)
 
 ## UseCase
