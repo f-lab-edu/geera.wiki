@@ -9,6 +9,8 @@ JIRA와 유사한 이슈 추적관리 서비스를 구현합니다.
 ## ERD
 - [Geera Database Scheme](https://github.com/f-lab-edu/geera/assets/62599371/f98b6885-cd59-408f-9d89-bf76505cdbe9)
 
+## Use Case
+- [Use Case](./use-case)
 
 ## Issue Post
 - [Issue Post](./Issue-post)
