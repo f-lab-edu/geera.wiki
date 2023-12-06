@@ -22,7 +22,7 @@ GQL에서 조건은 다음과 같이 형성됩니다
 ```sql
 Condition ::= field op values
 ```
-- field: 쿼리할 데이터 필드를 나타냅니다. 
+- `field`: 쿼리할 데이터 필드를 나타냅니다. 
 유효한 필드는 아래와 같습니다
 
 |field|설명|
@@ -40,8 +40,8 @@ Condition ::= field op values
 |`CREATE_AT`|생성 시간|
 |`TOP_ISSUE`|주요 이슈 여부|
 
-- op: 필드에 수행될 연산을 정의합니다. 지원되는 연산에는 >, <, >=, <=, NOT, IS, IN, NOT IN이 있습니다.
-- values: 필드와 비교할 값(들)입니다.
+- `op`: 필드에 수행될 연산을 정의합니다. 지원되는 연산에는 `>`, `<`, `>=`, `<=`, `NOT`, `IS`, `IN`, `NOT IN`이 있습니다.
+- `values`: 필드와 비교할 값(들)입니다.
 
 ### 값 (Values)
 값은 단일 값 또는 값 목록으로 지정할 수 있습니다
@@ -50,7 +50,7 @@ Condition ::= field op values
 values ::= value | "(" value ( "," value )* ")"
 ```
 
-- value: STRING_LITERAL 또는 INT_LITERAL일 수 있습니다.
+- `value`: `STRING_LITERAL` 또는 `INT_LITERAL`일 수 있습니다.
 
 ### 키워드 (Keywords)
 여러 조건을 결합하는 데 사용되는 키워드:
@@ -58,8 +58,8 @@ values ::= value | "(" value ( "," value )* ")"
 ```sql
 keyword ::= ( "AND" | "OR" )
 ```
-- AND: 두 조건이 모두 참이어야 함을 지정합니다.
-- OR: 조건 중 하나라도 참이면 됨을 지정합니다.
+- `AND`: 두 조건이 모두 참이어야 함을 지정합니다.
+- `OR`: 조건 중 하나라도 참이면 됨을 지정합니다.
 
 ### 예시
 다음은 몇 가지 예시 쿼리입니다:
