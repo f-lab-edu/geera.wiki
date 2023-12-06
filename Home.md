@@ -12,5 +12,8 @@ JIRA와 유사한 이슈 추적관리 서비스를 구현합니다.
 ## Use Case
 - [Use Case](./Use‐case)
 
+## API 문서
+- [API 문서](http://101.101.216.182:8080/docs/swagger-ui/index.html#/)
+
 ## Issue Post
 - [Issue Post](./Issue-post)
