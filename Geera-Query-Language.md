@@ -64,6 +64,6 @@ keyword ::= ( "AND" | "OR" )
 ### 예시
 다음은 몇 가지 예시 쿼리입니다:
 
-- 특정 프로젝트의 모든 이슈 찾기: PROJECT_ID IS 123
-- 높은 우선순위의 이슈 찾기: ISSUE_PRIORITY > 3 AND ISSUE_STATUS IS "TODO"
-- 사용자 1이 보고한 이슈 또는 스프린트 5의 이슈 찾기: ISSUE_REPORTER_ID IS 1 OR SPRINT_ID IS 5
+- 특정 프로젝트의 모든 이슈 찾기: `PROJECT_ID IS 123`
+- 높은 우선순위의 이슈 찾기: `ISSUE_PRIORITY > 3 AND ISSUE_STATUS IS "TODO"`
+- 사용자 1이 보고한 이슈 또는 스프린트 5의 이슈 찾기: `ISSUE_REPORTER_ID IS 1 OR SPRINT_ID IS 5`
