@@ -17,4 +17,4 @@ JIRA와 유사한 이슈 추적관리 서비스를 구현합니다.
 - [Geera Query Language 개요](./geera-query-language)
 
 ## Issue Post
-- [Issue Post](./Issue-post)
+- [수요가 많은 리소스의 복잡한 필터링 조건을 만족시키는 API](https://seungminyi.tistory.com/2)
