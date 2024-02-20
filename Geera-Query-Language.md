@@ -8,7 +8,7 @@ Geera Query Language (GQL)는 프로젝트 관리 시스템에서 이슈를 관�
 
 ## 문법 구조
 
-GQL 쿼리의 기본 구조는 다음과 같습니다
+GQL 쿼리의 기본 구조는 다음과 같습니다 ([EBNF 표기법](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form)으로 작성되었습니다)
 
 ```sql
 query ::= [ condition ( keyword condition)* ]
